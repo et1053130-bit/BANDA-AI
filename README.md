@@ -1,2 +1,2 @@
-# Kwanza-Play
+BANDA-AI
 Visibilidade privada
