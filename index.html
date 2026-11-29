@@ -1,76 +1,156 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="pt">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101827">
-  <title>Kwanza-Play</title>
+  <meta name="description" content="BANDA-AI - Aprende, cria e vende negócios digitais.">
+  <title>BANDA-AI | Negócios Digitais</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">K</span><span>Kwanza-Play</span></a>
-    <button class="menu" id="menuBtn" aria-label="Abrir menu">☰</button>
-    <nav id="nav">
-      <a href="#inicio">Início</a><a href="#jogar">Jogar</a><a href="#carteira">Carteira</a><a href="#regras">Regras</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-copy">
-        <span class="eyebrow">DIVERSÃO • PERGUNTAS • DESAFIOS</span>
-        <h1>Joga, aprende e<br><em>acumula pontos.</em></h1>
-        <p>Bem-vindo ao Kwanza-Play. Participa nos desafios e acompanha os teus pontos num só lugar.</p>
-        <a class="primary" href="#jogar">Começar a jogar</a>
+<header class="topbar">
+  <a class="brand" href="#inicio">BANDA-AI</a>
+  <button id="menuBtn" aria-label="Abrir menu">☰</button>
+  <nav id="nav">
+    <a href="#inicio">Início</a>
+    <a href="#academia">Academia</a>
+    <a href="#loja">Loja digital</a>
+    <a href="#vendas">Vendas</a>
+    <a href="#carteira">Carteira</a>
+    <a href="#assistente">Assistente IA</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-copy">
+      <span class="eyebrow">APRENDE • CRIA • VENDE</span>
+      <h1>Constrói o teu futuro digital com a BANDA-AI.</h1>
+      <p>Aprende competências digitais, cria oportunidades e desenvolve o teu próprio negócio online.</p>
+      <a class="primary-btn" href="#academia">Começar a aprender</a>
+    </div>
+    <div class="hero-card">
+      <span>🚀</span>
+      <h2>O teu negócio começa aqui.</h2>
+      <p>Conhecimento, ferramentas e oportunidades num só lugar.</p>
+    </div>
+  </section>
+
+  <section class="section" id="academia">
+    <span class="eyebrow">FORMAÇÃO DIGITAL</span>
+    <h2>Academia BANDA-AI</h2>
+    <p>Aprende a desenvolver competências para trabalhar no mundo digital.</p>
+    <div class="card-grid">
+      <article class="card">
+        <span>📱</span>
+        <h3>Marketing digital</h3>
+        <p>Aprende a divulgar produtos e alcançar clientes.</p>
+        <a href="#assistente">Explorar formação</a>
+      </article>
+      <article class="card">
+        <span>🛒</span>
+        <h3>Vendas online</h3>
+        <p>Aprende a apresentar produtos e realizar vendas.</p>
+        <a href="#assistente">Explorar formação</a>
+      </article>
+      <article class="card">
+        <span>🤖</span>
+        <h3>Inteligência artificial</h3>
+        <p>Descobre ferramentas de IA para trabalhar melhor.</p>
+        <a href="#assistente">Explorar formação</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="loja">
+    <span class="eyebrow">MERCADO DIGITAL</span>
+    <h2>Loja de produtos digitais</h2>
+    <p>Descobre produtos, cursos e materiais digitais disponíveis para venda.</p>
+    <div id="products" class="card-grid">
+      <article class="card">
+        <span>📘</span>
+        <h3>Produtos digitais</h3>
+        <p>Espaço para cursos, e-books e materiais digitais.</p>
+        <button class="secondary-btn" type="button">Em preparação</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="vendas">
+    <span class="eyebrow">O TEU NEGÓCIO</span>
+    <h2>Painel de vendedor</h2>
+    <div class="card-grid">
+      <article class="card">
+        <h3>Minhas vendas</h3>
+        <p id="salesCount">0 vendas registadas</p>
+      </article>
+      <article class="card">
+        <h3>Minhas comissões</h3>
+        <p id="commission">0,00 Kz</p>
+      </article>
+      <article class="card">
+        <h3>Área de afiliados</h3>
+        <p>Partilha produtos e acompanha as tuas indicações.</p>
+        <button id="affiliateBtn" class="secondary-btn" type="button">Consultar afiliados</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="carteira">
+    <span class="eyebrow">GESTÃO FINANCEIRA</span>
+    <h2>A minha carteira</h2>
+    <div class="wallet-box">
+      <p>Saldo disponível</p>
+      <h3 id="walletBalance">0,00 Kz</h3>
+      <p>O saldo só será atualizado após confirmação de pagamentos e comissões reais.</p>
+      <button id="withdrawBtn" class="primary-btn" type="button">Solicitar levantamento</button>
+    </div>
+    <p id="walletMessage" role="status"></p>
+  </section>
+
+  <section class="section" id="assistente">
+    <span class="eyebrow">INTELIGÊNCIA ARTIFICIAL</span>
+    <h2>Assistente BANDA-AI</h2>
+    <p>Um espaço para tirar dúvidas sobre negócios digitais, marketing e vendas.</p>
+    <div class="chat-box">
+      <div id="chatMessages" aria-live="polite">
+        <p class="assistant-message">Olá! Sou o assistente BANDA-AI. Como posso ajudar no teu negócio digital?</p>
       </div>
-      <div class="hero-card">
-        <div class="coin">Kz</div>
-        <span>OS TEUS PONTOS</span>
-        <strong id="heroPoints">0</strong>
-        <small>Saldo demonstrativo</small>
-      </div>
-    </section>
+      <form id="chatForm">
+        <input id="chatInput" type="text" placeholder="Escreve a tua pergunta..." autocomplete="off" required>
+        <button class="primary-btn" type="submit">Enviar</button>
+      </form>
+      <p class="small-note">A ligação à inteligência artificial será configurada através de um serviço seguro no servidor.</p>
+    </div>
+  </section>
 
-    <section class="stats">
-      <article><span>🎮</span><div><b>Jogos</b><small>Desafios disponíveis</small></div></article>
-      <article><span>❓</span><div><b>Perguntas</b><small>Testa os teus conhecimentos</small></div></article>
-      <article><span>⭐</span><div><b>Pontos</b><small>Vê a tua pontuação</small></div></article>
-    </section>
+  <section class="section" id="publicidade">
+    <span class="eyebrow">PARCERIAS</span>
+    <h2>Publicidade e oportunidades</h2>
+    <div id="adContainer" class="ad-container">
+      Espaço reservado para publicidade autorizada.
+    </div>
+  </section>
 
-    <section class="section" id="jogar">
-      <div class="section-heading"><div><span class="eyebrow">ÁREA DE JOGO</span><h2>Desafio do dia</h2></div><span class="tag">DEMONSTRAÇÃO</span></div>
-      <div class="game">
-        <div class="game-icon">🧠</div>
-        <div class="game-content">
-          <h3>Pergunta rápida</h3>
-          <p id="question">Qual é a capital de Angola?</p>
-          <div class="answers" id="answers">
-            <button data-answer="Benguela">Benguela</button>
-            <button data-answer="Luanda">Luanda</button>
-            <button data-answer="Huambo">Huambo</button>
-          </div>
-          <p class="feedback" id="feedback" aria-live="polite"></p>
-        </div>
-      </div>
-    </section>
+  <section class="section" id="conta">
+    <h2>A tua conta BANDA-AI</h2>
+    <p>O registo, autenticação e proteção dos dados serão ligados ao serviço de utilizadores.</p>
+    <button id="accountBtn" class="secondary-btn" type="button">Área de utilizador</button>
+  </section>
+</main>
 
-    <section class="section wallet" id="carteira">
-      <div><span class="eyebrow">A TUA CONTA</span><h2>Carteira de pontos</h2><p>Os pontos abaixo são apenas de demonstração. Não representam dinheiro nem podem ser levantados nesta versão.</p></div>
-      <div class="wallet-box"><span>Saldo de pontos</span><strong><b id="points">0</b> pts</strong><button id="historyBtn" class="secondary">Ver atividade</button><p id="history" class="history">Ainda não há atividade.</p></div>
-    </section>
+<footer>
+  <strong>BANDA-AI</strong>
+  <p>Aprender, empreender e crescer no mundo digital.</p>
+  <p>© 2026 BANDA-AI. Todos os direitos reservados.</p>
+</footer>
 
-    <section class="section" id="regras">
-      <span class="eyebrow">TRANSPARÊNCIA</span><h2>Regras e segurança</h2>
-      <div class="rules">
-        <p><b>Publicidade:</b> os espaços publicitários só devem ser ativados depois de integrar uma rede de anúncios aprovada.</p>
-        <p><b>Prémios e levantamentos:</b> exigem regras públicas, validação contra fraude, parceiro de pagamentos e revisão legal antes de receber dinheiro real.</p>
-        <p><b>Privacidade:</b> esta demonstração não recolhe nem envia dados pessoais e não tem registo ou início de sessão.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer><b>Kwanza-Play</b><span>Projeto em desenvolvimento • Angola</span></footer>
-  <script src="app.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
+
+        
+    
